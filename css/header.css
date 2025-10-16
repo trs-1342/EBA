@@ -1,0 +1,83 @@
+#bas-all {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto !important;
+}
+
+#ustbag-mnu-vs {
+    width: 80%;
+    /* height: 200px; */
+    display: flex;
+    /* Navigasyon çubuğu yüksekliği */
+    position: absolute !important;
+    justify-content: center !important;
+    /* Navigasyon çubuğunu merkeze yerleştir */
+    /* background-color: rosybrown !important; */
+}
+
+#eba-logo {
+    position: absolute;
+    left: 0;
+    width: 100px;
+}
+
+#yuzyil2-logo {
+    position: absolute;
+    right: 200px;
+    width: 230px;
+}
+
+.main-menu {
+    top: -20px;
+    display: flex;
+    position: absolute;
+    right: 0;
+    list-style: none;
+}
+
+#bas-mnbas {
+    font-size: 22px;
+    /* margin: 20px; */
+}
+
+.main-menu[_ngcontent-c3]>li[_ngcontent-c3] {
+    display: block;
+    position: relative;
+    padding: 20px 10px 20px 0;
+    margin: 0 4px;
+}
+
+.main-menu .sub-menu {
+    text-align: right;
+    border-radius: 7px;
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 10%;
+    background-color: blueviolet;
+    border: 1px solid #ccc;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    width: 350px;
+    height: 390px;
+    overflow: auto;
+}
+
+#bas-mnbas:hover .sub-menu {
+    display: block;
+}
+
+.sub-menu li a {
+    display: block;
+    padding: 5px 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.sub-menu li a:hover {
+    background-color: rgb(96, 27, 161);
+    color: #000;
+}

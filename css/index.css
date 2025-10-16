@@ -1,0 +1,223 @@
+@font-face {
+    font-family: 'Sublima';
+    src:
+        url('../fonts/sublima/Sublima-ExtraBold.otf') format('woff'),
+        url('../fonts/sublima/Sublima-ExtraBoldItalic.otf') format('woff'),
+        url('../fonts/sublima/Sublima-ExtraLight.otf') format('truetype'),
+        url('../fonts/sublima/Sublima-ExtraLightItalic.otf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    /* background-color: blueviolet; */
+    font-family: 'Sublima', sans-serif;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* ARAMA KISMI */
+
+.armK {
+    display: flow-root !important;
+    width: 1000px;
+    height: 400px;
+    margin-top: 440px;
+    margin-left: 190px;
+    display: flex;
+}
+
+#klmayr {
+    font-size: 85px;
+    font-weight: 500;
+    color: white;
+}
+
+#forortalamak {
+    display: flex;
+}
+
+#aramaDeg {
+    width: 700px;
+    height: 60px;
+    border-radius: 50px;
+    font-size: 28px;
+    padding: 15px;
+    padding-left: 30px;
+    margin-bottom: 20px;
+    border: none;
+    font-weight: 400;
+}
+
+#aramaIc {
+    font-size: 28px;
+}
+
+#aramaBtn {
+    background-color: rgb(255, 123, 0);
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    margin-top: 5px;
+    margin-left: -55px;
+    box-sizing: border-box;
+}
+
+.kisiturukart {
+    background-color: #7b0c47;
+    border: none;
+    border-radius: 6px;
+    display: flex;
+    width: max-content;
+    margin: 20px;
+    margin-left: 0px;
+    margin-top: 10px;
+    transition: 0.6s;
+    padding-left: 10px;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+
+.kisiturukart:hover {
+    transition: 0.6s;
+    text-decoration: none;
+    box-shadow: 0 0 15px #5a0f51;
+    color: blue;
+}
+
+.kisiturukart a img {
+    left: 0;
+    width: 30px;
+}
+
+.kisiturukart a {
+    color: #ff80ab;
+    right: 0 !important;
+    justify-self: center;
+    justify-items: center;
+    font-size: 22px;
+    align-items: center;
+}
+
+#kisiTuruyazi a:hover {
+    color: #007bff;
+    transition: .3s;
+}
+
+#kisiTuruyazi {
+    position: relative !important;
+    font-size: 18px;
+    padding-top: 15px;
+}
+
+
+/*  */
+
+
+.altkism {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #dcd6ce;
+}
+
+/* .sayiliseyler {
+    margin-top: -100px;
+    background: linear-gradient(to bottom, rgb(254, 215, 87), rgb(227, 158, 69));
+    width: 1400px;
+    height: 220px;
+    border-radius: 20px;
+    margin-left: 250px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: inherit;
+} */
+
+
+/*  */
+
+
+/* #bsayi {
+    font-size: 50px;
+}
+
+#ksayi {
+    font-size: 30px;
+} */
+
+/* #cizgibolmekfor {
+    border-right: 1px solid white;
+    height: 100%;
+} */
+
+
+.sayiliseyler {
+    background: linear-gradient(to bottom, rgb(254, 215, 87), rgb(227, 158, 69));
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    margin-top: -80px;
+    /* max-width: 80%; */
+}
+
+.sayiliseyler .sayilar-text-top {
+    margin: 0 20px;
+    font-size: 40px;
+    line-height: 1;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.sayiliseyler .sayilar-text-bottom {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.sayiliseyler .sayilar-text-top-sayi {
+    margin-right: 5px;
+}
+
+.sayiliseyler .cizgi {
+    height: 2px;
+    width: calc(25% - 40px);
+    background-color: #ffffff;
+}
+
+
+/*  */
+
+#iceridenevarInID {
+    padding-top: 80px;
+    display: flex;
+    width: 100%;
+    background-color: #dcd6ce;
+}
+
+.custom-card {
+    width: 280px;
+    height: 370px;
+    margin: 20px auto !important;
+}
+
+.custom-card a {
+    color: black !important;
+    font-size: 16px;
+}
+
+#kartaciklamainfoyani {
+    color: #e1b5bb;
+}
+
+.custom-card .card-img-top {
+    height: 50%;
+}
+
+.custom-card .card-body {
+    height: 50%;
+    background-color: white;
+}
